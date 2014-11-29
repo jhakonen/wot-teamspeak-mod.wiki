@@ -1,3 +1,10 @@
+Version 0.5.0, 29.11.2014:
+- Added support for multiple TS servers.
+- Improved matching of players and TS users.
+- Fixed 'self_enabled' -options not working in tessu_mod.ini.
+- Fixed matching of players and TS users not working in Team Battle room.
+- Fixed TS user name change not detected.
+
 Version 0.4.0, 12.11.2014:
 - Added version number and url to official forum thread to python.log.
 - Added caching of matched TS users and players (issue #5).
@@ -5,6 +12,10 @@ Version 0.4.0, 12.11.2014:
 - Added coverage reporting for behavior tests.
 - Added support to WOT version 0.9.4.
 - Changed location of ini-file to '\res_mods\configs\tessu_mod\' (issue #9).
+
+Version 0.3.4, 5.11.2014:
+- Supports WOT version 0.9.4.
+- No code changes to previous version.
 
 Version 0.3.3, 12.10.2014:
 - Removed logging spam while speaking in garage.
