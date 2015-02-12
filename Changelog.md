@@ -1,3 +1,11 @@
+Version 0.5.2, 12.2.2015:
+- Supports WOT version 0.9.6.
+
+Version 0.5.1, 28.12.2014:
+- Supports WOT version 0.9.5.
+- Fixed missing VOIPManager.setPlayerTalking() method.
+- Fixed exception raised when changing channel in TS without power to subscribe to channel (fixes #14).
+
 Version 0.5.0, 29.11.2014:
 - Added support for multiple TS servers.
 - Improved matching of players and TS users.
