@@ -28,7 +28,7 @@ To execute them you need:
 
 Execute behavior tests in command prompt with:
 
-    behave
+    behave --tags=-disabled
 
 Coverage report is shown at end of the execution and is also generated in html form to coverage_report subfolder.
 
