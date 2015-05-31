@@ -24,7 +24,7 @@ Extract generated zip-archive to your WOT folder.
 
 Easy one liner (using 7-zip's command line tool 7za.exe) to compile and install to WOT, e.g:
 
-    package.py && 7za x tessumod*.zip -oE:\Games\World_of_Tanks -y
+    package.py && 7za x tessumod*-bin.zip -oE:\Games\World_of_Tanks -y
 
 TessuMod has also a battery of unit and behaviour tests.
 
