@@ -26,9 +26,9 @@ The plugin adds support for positional audio or 3D sound. In battle, with the pl
 ## Installation
 The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to TeamSpeak client and plugin hasn't been installed yet. From the notification you can start the installation wizard.
 
-Alternatively you can just execute installer manually. It's installer package **tessumod.ts3_plugin** is found from **res_mods\\<version>** -folder. Double clicking the file will start the installation.
+Alternatively you can just execute installer manually. It's installer package **tessumod.ts3_plugin** is found from **res_mods\\\<version\>** -folder. Double clicking the file will start the installation.
 
-You may need to restart TeamSpeak after installation.
+You may need to restart TeamSpeak after the installation has finished.
 
 ## Configuration
 Plugin's settings can be found from TeamSpeak main window's menu:
