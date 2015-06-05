@@ -30,4 +30,22 @@ Alternatively you can just execute installer manually. It's installer package **
 
 You may need to restart TeamSpeak after installation.
 
+## Configuration
+Plugin's settings can be found from TeamSpeak main window's menu:
+![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_settings_menu.png)
 
+The dialog which opens provides following settings:
+
+### General:
+* **Enable Positional Audio** - Toggles positional audio on / off.
+
+### Audio:
+* **Test Speakers** - With Test button you can test how different audio settings affects to audio playback. The testing feeds out noise from TeamSpeak's currently selected audio device. Position of the audio source rotates around you depending what has been chosen in **Rotate audio source** -setting.
+* **Horizontally (around y-axis)** - The noise playback's position starts from behind you and rotates counter-clockwise around you, first to right size, then to front of you, then to your left size and finally back to behind you.
+* **Vertically (around z-axis)** - The noise playback's position starts from below you and rotates first to right size, then to above of you, then to your left size and finally back to your below.
+* **Vertically (around x-axis)** - The noise playback's position starts from below you and rotates first to front of you then to above of you, then to behind you and finally back to your below.
+* **Select Audio Backend** - Selector for audio positioning engine. OpenAL provides more functionality and configuration options and it is enabled by default. If you encounter issues with OpenAL you can also fallback to use TeamSpeak's own internal positioning engine.
+* **Enable HRTF** - Improves audio positioning when using headphones or headsets.
+* **Select default HRTF data set** - HRTF data set to use.
+* **Logging level** - Selects OpenAL's logging level to use. Those logs are found from TeamSpeak > Tools > Client Log.
+* **Advanced Settings** - opens OpenAL configuration file to a text editor. Any changes done to that file take effect immediately upon file save.
