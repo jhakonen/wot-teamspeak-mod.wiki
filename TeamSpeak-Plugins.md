@@ -70,9 +70,24 @@ To calibrate the audio output do following:
 
 When you find a data set that works for you just leave it selected and it will be used from now on.  
 
+#### Virtual Surround
 
+Your sound card or integrated audio chip, or perhaps your headphones or a separate software might provide virtual surround support. Usually the virtual surround means something that converts 5.1 or 7.1 multichannel audio to stereo adding audio cues into the output signal:
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_virtual_surround.png)
 
+With virtual surround voices are positioned so that you can tell if the voice is coming from left, right, front or back (or somewhere between). Do note though that none of these provide ability to position audio below or above you.
+
+To enable virtual surround you need to select either **OpenAL Soft** or **TeamSpeak's Built-in Audio**. Then you need to enable the virtual surround support from your output device/card/software/whatever...
+
+For Creative's Zx -series this is done from Sound Blaster's control panel at **SBX Pro Studio** -tab and toggling on **SBX Pro Studio** -button. Make sure you have headphones selected.
+
+Here's a few other virtual surround technologies out there:
+* Creative CMSS-3D
+* Razer Surround
+* Dolpy Headphone
+* Realtek Virtual Surround
+
+#### Stereo Only
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_stereo.png)
 
 
