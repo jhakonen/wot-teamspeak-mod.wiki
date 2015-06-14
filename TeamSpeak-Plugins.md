@@ -24,7 +24,11 @@ This plugin comes with TessuMod and users can install it as well. The plugin is 
 The plugin adds support for positional audio or 3D sound. In battle, with the plugin installed, user voices appear to come from their vehicle's direction.
 
 ## Installation
-The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to TeamSpeak client and plugin hasn't been installed yet. From the notification you can start the installation wizard.
+The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to TeamSpeak client and plugin hasn't been installed yet:
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_notification.png)
+
+From the notification you can start the installation wizard. If you're using Windows Vista or newer you will likely get prompted for admin priviledges which looks something like this (sorry, finnish only):
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_uac_prompt.png)
 
 Alternatively you can just execute installer manually. It's installer package **tessumod.ts3_plugin** is found from **res_mods\\\<version\>** -folder. Double clicking the file will start the installation.
 
