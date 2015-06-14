@@ -45,6 +45,23 @@ The dialog which opens provides following settings:
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_settings_dialogs.png)
 
+Hover mouse over the different UI controls for tool tips of what each control does.
+
+Next sections attempt to describe how you should configure the audio options depending of what kind of audio hardware you're using. First, do you use headphones or external speakers with TeamSpeak?
+
+### Headphones
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_hrtf.png)
+
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_virtual_surround.png)
+
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_stereo.png)
+
+
+### External Speakers
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_speakers.png)
+
+
+
 ### General:
 * **Enable Positional Audio** - Toggles positional audio on / off.
 
