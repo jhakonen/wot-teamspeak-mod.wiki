@@ -93,26 +93,17 @@ Here's a few other virtual surround technologies out there:
 See if your hardware already supports one of these.
 
 #### Stereo Only
-Perhaps the worst choice. With this you can only hear if the sound is coming from left or right side (or somewhere between):
+Perhaps the worst choice. TeamSpeak outputs stereo audio which is fed as is to headphones:
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_stereo.png)
+
+With this you can only hear if the sound is coming from left or right side (or somewhere between), no positioning to front, back, above or below will occur.
 
 To use this select either **OpenAL Soft** or **TeamSpeak's Built-in Audio**. Make sure HRTF is not enabled and neither any virtual surround functionality.
 
 ### External Speakers (or 5.1/7.1 Headphones)
+Audio positioning accuracy depends greatly from amount of speakers you have connected.
+
+With this choice TeamSpeak outputs whatever audio channels your sound card is configured to use and sound card then pipes the signals to your speakers:
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_speakers.png)
 
-
-
-### General:
-* **Enable Positional Audio** - Toggles positional audio on / off.
-
-### Audio:
-* **Test Speakers** - With Test button you can test how different audio settings affects to audio playback. The testing feeds out noise from TeamSpeak's currently selected audio device. Position of the audio source rotates around you depending what has been chosen in **Rotate audio source** -setting.
-* **Horizontally (around y-axis)** - The noise playback's position starts from behind you and rotates counter-clockwise around you, first to right size, then to front of you, then to your left size and finally back to behind you.
-* **Vertically (around z-axis)** - The noise playback's position starts from below you and rotates first to right size, then to above of you, then to your left size and finally back to your below.
-* **Vertically (around x-axis)** - The noise playback's position starts from below you and rotates first to front of you then to above of you, then to behind you and finally back to your below.
-* **Select Audio Backend** - Selector for audio positioning engine. OpenAL provides more functionality and configuration options and it is enabled by default. If you encounter issues with OpenAL you can also fallback to use TeamSpeak's own internal positioning engine.
-* **Enable HRTF** - Improves audio positioning when using headphones or headsets.
-* **Select default HRTF data set** - HRTF data set to use.
-* **Logging level** - Selects OpenAL's logging level to use. Those logs are found from TeamSpeak > Tools > Client Log.
-* **Advanced Settings** - opens OpenAL configuration file to a text editor. Any changes done to that file take effect immediately upon file save.
+Note that audio can be positioned at best to your left, right, front or back side (or somewhere between) if you have four or more speakers connected. No positioning to your above or below will occur. 
