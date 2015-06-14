@@ -50,7 +50,26 @@ Hover mouse over the different UI controls for tool tips of what each control do
 Next sections attempt to describe how you should configure the audio options depending of what kind of audio hardware you're using. First, do you use stereo headphones or external speakers with TeamSpeak?
 
 ### Stereo Headphones
+
+#### OpenAL + HRTF
+Perhaps best results you would get by selecting **OpenAL Soft** and checking **Enable HRTF**. The idea is that TeamSpeak (with help of OpenAL's HRTF-feature) adds audio cues to the stereo output signal which alter the audio to make it sound like it comes from a certain direction:
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_hrtf.png)
+
+With those options voices are positioned so that you can tell if the voice is coming from left, right, front, back, below or above you (or somewhere between). 
+
+Do note though that the HRTF-feature is very subjective. What one hears as accurate positioning might not sound accurate at all to someone else. You might even confuse voice coming from behind coming you as coming from your front or vice-versa.
+
+For this reason the plugin comes with a bunch of HRTF data sets which you can select from. Each data set alters the audio cues in different ways. Hopefully you can find one that fits for you.
+
+To calibrate the audio output do following:
+* Select **OpenAL Soft**, check **enable HRTF** and **Horizontally (around y-axis)**,
+* Select a HRTF data set from the list,
+* Press **Test** button
+* Listen the test tone, it should sound like the tone is rotating around you counter-clockwise starting your behind and moving first to right, then front, then left and finally back to behind. The test tone should stay vertically at same level and you shouldn't get front and back mixed up.
+* Pick next data set, rinse and repeat...
+
+When you find a data set that works for you just leave it selected and it will be used from now on.  
+
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_virtual_surround.png)
 
