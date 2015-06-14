@@ -28,7 +28,7 @@ The mod advertises the plugin in-game in garage's system notification center (lo
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_notification.png)
 
-From the notification you can start the installation wizard. If you're using Windows Vista or newer you will likely get prompted for admin priviledges which looks something like this (sorry, Finnish only):
+From the notification you can start the installation wizard. If you're using Windows Vista or newer you will likely get prompted for admin priviledges which looks something like this (screenshot from Finnish language Windows 7):
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_uac_prompt.png)
 
