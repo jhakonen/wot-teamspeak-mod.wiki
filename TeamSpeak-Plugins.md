@@ -38,9 +38,12 @@ You may need to restart TeamSpeak after the installation has finished.
 
 ## Configuration
 Plugin's settings can be found from TeamSpeak main window's menu:
+
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_settings_menu.png)
 
 The dialog which opens provides following settings:
+
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_settings_dialogs.png)
 
 ### General:
 * **Enable Positional Audio** - Toggles positional audio on / off.
