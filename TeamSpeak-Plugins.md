@@ -38,7 +38,7 @@ You may need to restart TeamSpeak after the installation has finished.
 
 ## Configuration
 Plugin's settings can be found from TeamSpeak main window's menu:
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_settings_menu.png)
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_settings_menu.png)
 
 The dialog which opens provides following settings:
 
