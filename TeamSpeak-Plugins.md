@@ -50,6 +50,9 @@ Hover mouse over the different UI controls for tool tips of what each control do
 Next sections attempt to describe how you should configure the audio options depending of what kind of audio hardware you're using. First, do you use stereo headphones or external speakers with TeamSpeak?
 
 ### Stereo Headphones
+Most of the headphones or headsets out there use stereo input. That is one channel/speaker per ear. If you have 5.1/7.1 headphones then see instructions later on below for external speakers.
+
+You have basically three possible ways you can configure your headphones, listed below.
 
 #### OpenAL + HRTF
 Perhaps best results you would get by selecting **OpenAL Soft** and checking **Enable HRTF**. The idea is that TeamSpeak (with help of OpenAL's HRTF-feature) adds audio cues to the stereo output signal which alter the audio to make it sound like it comes from a certain direction:
@@ -79,7 +82,7 @@ With virtual surround voices are positioned so that you can tell if the voice is
 
 To enable virtual surround you need to select either **OpenAL Soft** or **TeamSpeak's Built-in Audio**. Then you need to enable the virtual surround support from your output device/card/software/whatever...
 
-For Creative's Zx -series this is done from Sound Blaster's control panel at **SBX Pro Studio** -tab and toggling on **SBX Pro Studio** -button. Make sure you have headphones selected.
+For Creative's Zx -series this is done from Sound Blaster's control panel at SBX Pro Studio -tab and toggling on SBX Pro Studio -button. Make sure you have headphones selected.
 
 Here's a few other virtual surround technologies out there:
 * Creative CMSS-3D
@@ -87,9 +90,13 @@ Here's a few other virtual surround technologies out there:
 * Dolpy Headphone
 * Realtek Virtual Surround
 
+See if your hardware already supports one of these.
+
 #### Stereo Only
+Perhaps the worst choice. With this you can only hear if the sound is coming from left or right side (or somewhere between):
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_stereo.png)
 
+To use this select either **OpenAL Soft** or **TeamSpeak's Built-in Audio**. Make sure HRTF is not enabled and neither any virtual surround functionality.
 
 ### External Speakers (or 5.1/7.1 Headphones)
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_speakers.png)
