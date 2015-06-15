@@ -1,4 +1,4 @@
-TessuMod depends of two TeamSpeak plugins to function:
+TessuMod depends on two TeamSpeak plugins to function:
 * Client Query Plugin and
 * TessuMod Plugin.
 
@@ -28,7 +28,7 @@ The mod advertises the plugin in-game in garage's system notification center (lo
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_notification.png)
 
-From the notification you can start the installation wizard. If you're using Windows Vista or newer you will likely get prompted for admin priviledges which looks something like this (screenshot from Finnish language Windows 7):
+From the notification you can start the installation wizard. If you're using Windows Vista or newer you will likely get prompted for admin privileges which looks something like this (screenshot from Finnish language Windows 7):
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_uac_prompt.png)
 
@@ -66,9 +66,9 @@ Perhaps best results you would get by selecting **OpenAL Soft** and checking **E
 
 With those options voices are positioned so that you can tell if the voice is coming from left, right, front, back, below or above you (or somewhere between). 
 
-Do note though that the HRTF-feature is very subjective. What one hears as accurate positioning might not sound accurate at all to someone else. You might even confuse voice coming from behind coming you as coming from your front or vice-versa.
+Do note though that the HRTF-feature is very subjective. What one hears as accurate positioning might not sound accurate at all to someone else. You might even confuse voice coming from behind coming you as coming from your front or vice versa.
 
-For this reason the plugin comes with a bunch of HRTF data sets which you can select from. Each data set alters the audio cues in different ways. Hopefully you can find one that fits for you.
+For this reason the plugin comes with a bunch of HRTF data sets which you can select from. All data sets alter the audio cues in different ways. Hopefully you can find one that fits for you.
 
 To calibrate the audio output do following:
 * Select **OpenAL Soft**, check **enable HRTF** and **Horizontally (around y-axis)**,
