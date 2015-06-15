@@ -19,12 +19,12 @@ http://forum.teamspeak.com/showthread.php/66509-Official-ClientQuery-Plugin
 
 # TessuMod Plugin
 
-This plugin comes with TessuMod and users can install it as well. The plugin is **optional**, there is no need to install it, the mod will function without it.
+With this plugin TessuMod supports 3D audio, positioning users voice in TeamSpeak so that their voices appear to come from their vehicle's direction on battlefield.
 
-The plugin adds support for positional audio or 3D sound. In battle, with the plugin installed, user voices appear to come from their vehicle's direction.
+Plugin's installer is included in TessuMod's release archive and you can install it if you wish. Installation is **optional**, TessuMod works fine without it, it just will not support 3D audio without it. 
 
 ## Installation
-The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to TeamSpeak client and plugin hasn't been installed yet:
+The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to your TeamSpeak client and the plugin hasn't been installed yet:
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_notification.png)
 
