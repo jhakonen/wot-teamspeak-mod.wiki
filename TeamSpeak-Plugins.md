@@ -36,7 +36,9 @@ From the notification you can start the installation wizard. If you're using Win
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_uac_prompt.png)
 
-Alternatively you can just execute installer manually. It's installer package **tessumod.ts3_plugin** is found from **res_mods\\\<version\>** -folder. Double clicking the file will start the installation.
+Alternatively you can just execute installer manually. It's installer package **tessumod.ts3_plugin** is found from **res_mods\\\<version\>** -folder. Double clicking the file will start the installation:
+
+![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_install_wizard.png)
 
 You may need to restart TeamSpeak after the installation has finished.
 
