@@ -70,7 +70,7 @@ Perhaps best results you would get by selecting **OpenAL Soft** and checking **E
 
 With those options voices are positioned so that you can tell if the voice is coming from left, right, front, back, below or above you (or somewhere between). 
 
-Do note though that the HRTF-feature is very subjective. What one hears as accurate positioning might not sound accurate at all to someone else. You might even confuse voice coming from behind coming you as coming from your front or vice versa.
+Do note though that the HRTF-feature is very subjective. What one hears as accurate positioning might not sound accurate at all to someone else. You might even confuse voice coming from behind you as coming from your front or vice versa.
 
 For this reason the plugin comes with a bunch of HRTF data sets which you can select from. All data sets alter the audio cues in different ways. Hopefully you can find one that fits for you.
 
