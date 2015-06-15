@@ -1,6 +1,6 @@
 TessuMod depends on two TeamSpeak plugins to function:
-* Client Query Plugin and
-* TessuMod Plugin.
+* [Client Query Plugin](#client-query-plugin) and
+* [TessuMod Plugin](#tessumod-plugin).
 
 Following subsections describe them more closely.
 
