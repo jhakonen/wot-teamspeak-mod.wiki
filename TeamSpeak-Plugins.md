@@ -45,9 +45,15 @@ The dialog which opens provides following settings:
 
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/plugin_settings_dialogs.png)
 
-Hover mouse over the different UI controls for tool tips of what each control does.
+You can find more information when you hover mouse over the different UI controls within the dialog for tooltips of what each control does.
 
-Next sections attempt to describe how you should configure the audio options depending of what kind of audio hardware you're using. First, do you use stereo headphones or external speakers with TeamSpeak?
+Next sections attempt to describe how you should configure the audio options depending of what kind of audio hardware you're using:
+
+1. [Stereo Headphones](#stereo-headphones)
+   1. [OpenAL + HRTF](#openal--hrtf)
+   1. [Virtual Surround](#virtual-surround)
+   1. [Stereo Only](#stereo-only)
+1. [External Speakers (or 5.1/7.1 Headphones)](#external-speakers-or-5171-headphones)
 
 ### Stereo Headphones
 Most of the headphones or headsets out there use stereo input. That is one channel/speaker per ear. If you have 5.1/7.1 headphones then see instructions later on below for external speakers.
