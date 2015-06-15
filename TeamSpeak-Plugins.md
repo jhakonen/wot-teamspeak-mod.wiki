@@ -23,6 +23,10 @@ With this plugin TessuMod supports 3D audio, positioning users voice in TeamSpea
 
 Plugin's installer is included in TessuMod's release archive and you can install it if you wish. Installation is **optional**, TessuMod works fine without it, it just will not support 3D audio without it. 
 
+All positioning is done on your computer, no player positions or other data is sent to external servers or to other TeamSpeak users.
+
+Also, other players do not need to have TessuMod or this plugin installed for their voices to be correctly positioned for you. All that is required is that the players are succesfully matched to their TeamSpeak users at your end.
+
 ## Installation
 The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to your TeamSpeak client and the plugin hasn't been installed yet:
 
