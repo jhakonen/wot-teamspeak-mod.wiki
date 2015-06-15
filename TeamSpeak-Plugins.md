@@ -116,4 +116,6 @@ Audio positioning accuracy depends greatly from amount of speakers you have conn
 With this choice TeamSpeak outputs whatever audio channels your sound card is configured to use and sound card then pipes the signals to your speakers:
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/wiki/audio_flows_speakers.png)
 
-Note that audio can be positioned at best to your left, right, front or back side (or somewhere between) if you have four or more speakers connected. No positioning to your above or below will occur. 
+Note that audio can be positioned at best to your left, right, front or back side (or somewhere between) if you have four or more speakers connected. No positioning to your above or below will occur.
+
+To use this select either **OpenAL Soft** or **TeamSpeak's Built-in Audio**. Make sure HRTF is not enabled and neither any virtual surround functionality.
