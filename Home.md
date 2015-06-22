@@ -1,14 +1,14 @@
-TessuMod
-========
+# TessuMod
 
-JHakonen's mod for integrating TeamSpeak(TS) into World of Tanks (WOT).
+A modification for integrating TeamSpeak into Wargaming's World of Tanks game.
 
-This mod enables ingame notifications when a player speaks in TS. The notifications include:
-- Normal ingame voice chat notifications:
-  - green wave animations under player's name at garage in e.g. training room, platoon, etc. views,
-  - green wave animations at battle in the player panels,
-  - speaker icon on top of a tank in battle
-- Notication in minimap around speaking player's tank marker
+The mod provides visual feedback in-game when a player speaks in TeamSpeak and positions speakers voice in TeamSpeak so that their voice appears to come from their vehicle's direction on battlefield.
 
-Compatible with WOT version 0.9.4. 
+The visual feedback includes:
+- Normal ingame voice chat notifications under player's name in e.g. training room, platoon, etc. views:
+![](https://dl.dropboxusercontent.com/u/37902077/wot/tessu_mod/trainingroom.png)
+- and in battle (under player's name in side panels, speaker icon above vehicles and focus animation in minimap):
+![](https://dl.dropboxusercontent.com/u/37902077/wot/tessu_mod/battle_preview.jpg)
+
+
 
