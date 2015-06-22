@@ -10,5 +10,6 @@ The visual feedback includes:
 - and in battle (under player's name in side panels, speaker icon above vehicles and focus animation in minimap):
 ![](https://dl.dropboxusercontent.com/u/37902077/wot/tessu_mod/battle_preview.jpg)
 
-
+For the audio positioning you need to install a plugin to TeamSpeak (included with mod's release archive), for more details, see:
+https://github.com/jhakonen/wot-teamspeak-mod/wiki/TeamSpeak-Plugins#tessumod-plugin
 
