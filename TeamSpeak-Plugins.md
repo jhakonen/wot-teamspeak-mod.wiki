@@ -8,7 +8,7 @@ Following subsections describe them more closely.
 
 Client Query comes with TeamSpeak and is enabled by default. The plugin offers most of the functionality that you can do through TeamSpeak's user interface, but in a form of a simplified command line terminal:
 
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/client_query_example.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/client_query_example.png|height=264px]]
 
 TessuMod uses this plugin to detect when TeamSpeak is up and running, when TeamSpeak is connected to a server, when users speak or stop speaking, etc...
 
@@ -30,26 +30,26 @@ Also, other players do not need to have TessuMod or this plugin installed for th
 ## Installation
 The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to your TeamSpeak client and the plugin hasn't been installed yet:
 
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_notification.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_notification.png|height=492px]]
 
 From the notification you can start the installation wizard. If you're using Windows Vista or newer you will likely get prompted for admin privileges which looks something like this (screenshot from Finnish language Windows 7):
 
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_uac_prompt.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_uac_prompt.png|height=261px]]
 
 Alternatively you can just execute installer manually. It's installer package **tessumod.ts3_plugin** is found from **res_mods\\\<version\>** -folder. Double clicking the file will start the installation:
 
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_wizard.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_wizard.png|height=498px]]
 
 You may need to restart TeamSpeak after the installation has finished.
 
 ## Configuration
 Plugin's settings can be found from TeamSpeak main window's menu:
 
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_settings_menu.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_settings_menu.png|height=119px]]
 
 The dialog which opens provides following settings:
 
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_settings_dialogs.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_settings_dialogs.png|height=566px]]
 
 You can find more information when you hover mouse over the different UI controls within the dialog for tooltips of what each control does.
 
@@ -68,7 +68,7 @@ You have basically three possible ways you can configure your headphones, listed
 
 #### OpenAL + HRTF
 Perhaps best results you would get by selecting **OpenAL Soft** and checking **Enable HRTF**. The idea is that TeamSpeak (with help of OpenAL's HRTF-feature) adds audio cues to the stereo output signal which alter the audio to make it sound like it comes from a certain direction:
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_hrtf.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_hrtf.png|height=112px]]
 
 With those options voices are positioned so that you can tell if the voice is coming from left, right, front, back, below or above you (or somewhere between). 
 
@@ -88,7 +88,7 @@ When you find a data set that works for you just leave it selected and it will b
 #### Virtual Surround
 
 Your sound card or integrated audio chip, or perhaps your headphones or a separate software might provide virtual surround support. Usually the virtual surround means something that converts 5.1 or 7.1 multichannel audio to stereo adding audio cues into the output signal:
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_virtual_surround.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_virtual_surround.png|height=122px]]
 
 With virtual surround voices are positioned so that you can tell if the voice is coming from left, right, front or back (or somewhere between). Do note though that none of these provide ability to position audio below or above you.
 
@@ -106,7 +106,7 @@ See if your hardware already supports one of these.
 
 #### Stereo Only
 Perhaps the worst choice. TeamSpeak outputs stereo audio which is fed as is to headphones:
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_stereo.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_stereo.png|height=122px]]
 
 With this you can only hear if the sound is coming from left or right side (or somewhere between), no positioning to front, back, above or below will occur.
 
@@ -116,7 +116,7 @@ To use this select either **OpenAL Soft** or **TeamSpeak's Built-in Audio**. Mak
 Audio positioning accuracy depends greatly from amount of speakers you have connected.
 
 With this choice TeamSpeak outputs whatever audio channels your sound card is configured to use and sound card then pipes the signals to your speakers:
-![](https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_speakers.png)
+[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/audio_flows_speakers.png|height=145px]]
 
 Note that audio can be positioned at best to your left, right, front or back side (or somewhere between) if you have four or more speakers connected. No positioning to your above or below will occur.
 
