@@ -26,22 +26,16 @@ Easy one liner (using 7-zip's command line tool 7za.exe) to compile and install 
 
     package.py && 7za x tessumod*-bin.zip -oE:\Games\World_of_Tanks -y
 
-TessuMod has also a battery of unit and behaviour tests.
+TessuMod has also a battery of unit and functional tests.
 
 To execute them you need:
  * Windows
  * Command Prompt
  * Python 2.7
- * [Behave](http://pythonhosted.org/behave/install.html) test runner
- * [Coverage.py](https://pypi.python.org/pypi/coverage)
  * [Nose](https://nose.readthedocs.org/en/latest)
+ * [Nosepipe](https://pypi.python.org/pypi/nosepipe) plugin for Nose
+ * Patch Nosepipe with https://github.com/dmccombs/nosepipe/pull/13 pull request
 
-Execute behavior tests in command prompt with:
+Execute all tests in command prompt with:
 
-    behave --tags=-disabled
-
-Coverage report is shown at end of the execution and is also generated in html form to coverage_report subfolder.
-
-For unit tests execute in command prompt:
-
-    nosetests
+    nosetests -c all_tests.cfg
