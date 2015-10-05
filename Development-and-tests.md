@@ -32,8 +32,9 @@ To execute them you need:
  * Windows
  * Command Prompt
  * Python 2.7
- * [Nose](https://nose.readthedocs.org/en/latest)
- * [Nosepipe](https://pypi.python.org/pypi/nosepipe) plugin for Nose
+ * [Mock](https://pypi.python.org/pypi/mock) (pip install mock)
+ * [Nose](https://nose.readthedocs.org/en/latest) (pip install nose)
+ * [Nosepipe](https://pypi.python.org/pypi/nosepipe) plugin for Nose (pip install nosepipe)
  * Patch Nosepipe with https://github.com/dmccombs/nosepipe/pull/13 pull request
 
 Execute all tests in command prompt with:
