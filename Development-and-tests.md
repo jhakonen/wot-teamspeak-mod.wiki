@@ -35,7 +35,7 @@ To execute them you need:
  * [Mock](https://pypi.python.org/pypi/mock) (pip install mock)
  * [Nose](https://nose.readthedocs.org/en/latest) (pip install nose)
  * [Nosepipe](https://pypi.python.org/pypi/nosepipe) plugin for Nose (pip install nosepipe)
- * Patch Nosepipe with https://github.com/dmccombs/nosepipe/pull/13 pull request
+ * Patch C:\Python27\Lib\site-packages\nosepipe.py with https://github.com/dmccombs/nosepipe/pull/13 pull request
 
 Execute all tests in command prompt with:
 
