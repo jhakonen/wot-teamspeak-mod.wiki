@@ -5,37 +5,44 @@ To build the mod, you will need:
  * Windows
  * Command Prompt
  * Python 2.7
- * Visual Studio 2012 (Express works fine)
- * Qt 5.2.1 msvc2012 x86
- * Qt 5.2.1 msvc2012 x64
-
-Set following environment variables:
-
-    set QTDIR_X86=E:\Qt\Qt5.2.1\5.2.1\msvc2012
-    set QTDIR_X64=E:\Qt\Qt5.2.1\5.2.1\msvc2012_64
-
-Adjust the paths to match your Qt installation directories.
+ * Visual Studio 2013 (Express works fine)
+ * Qt 5.4.1 msvc2013 x86
+ * Qt 5.4.1 msvc2013 x64
 
 Execute in command prompt:
 
-    package.py
+    pip install -r requirements.txt
+    make.py configure --qmake-x86="E:\Qt\Qt5.4.1\5.4\msvc2013\bin\qmake.exe"
+    make.py configure --qmake-x64="E:\Qt\Qt5.4.1_64\5.4\msvc2013_64\bin\qmake.exe"
+    make.py configure --msvc-vars="C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
+    make.py configure --wot-install="E:\Games\World_of_Tanks"
 
-Extract generated zip-archive to your WOT folder.
+Adjust the paths to match your environment.
 
-Easy one liner (using 7-zip's command line tool 7za.exe) to compile and install to WOT, e.g:
+To compile and package everything, execute command:
 
-    package.py && 7za x tessumod*-bin.zip -oE:\Games\World_of_Tanks -y
+    make.py build
 
-TessuMod has also a battery of unit and functional tests.
+To compile, package and install the mod to World of Tanks's installation directory, execute command:
 
-To execute them you need:
- * Windows
- * Command Prompt
- * Python 2.7
- * [Mock](https://pypi.python.org/pypi/mock) (pip install mock)
- * [Nose](https://nose.readthedocs.org/en/latest) (pip install nose)
- * [Nosepipe](https://pypi.python.org/pypi/nosepipe) plugin for Nose (pip install nosepipe)
+    make.py install
 
-Execute all tests in command prompt with:
+You can also follow python.log for changes with command:
 
-    nosetests -c all_tests.cfg
+    make.py tail
+
+For running unit tests and functional tests execute command:
+
+    make.py tests
+
+To start from clean table, without previous build artifacts and packages execute command:
+
+    make.py clean
+
+If you're lazy and don't care to install Visual Studio and Qt libraries (or just want a fast build) you can skip building of TessuMod's TeamSpeak Plugin with command:
+
+    make.py --exclude-tags=tsplugin install
+
+All taken together for fast testing of your changes:
+
+    make.py --exclude-tags=tsplugin clean install tail
