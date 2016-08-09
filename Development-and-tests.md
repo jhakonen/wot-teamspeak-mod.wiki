@@ -1,48 +1,76 @@
 With bugs and improvement ideas please use the Issues to report them.
 Also, pull requests are welcome. :)
 
-To build the mod, you will need:
- * Windows
- * Command Prompt
- * Python 2.7
- * Visual Studio 2013 (Express works fine)
- * Qt 5.4.1 msvc2013 x86
- * Qt 5.4.1 msvc2013 x64
+# Setup development environment
+Install following tools:
+ * Powershell v5 (Windows 10 has it by default)
+ * Vagrant (https://www.vagrantup.com/downloads.html)
+ * Oracle Virtualbox (https://www.virtualbox.org/wiki/Downloads)
+ * A Git client (f.e. https://git-scm.com/download/win)
 
-Execute in command prompt:
+Then, install vagrant-reload plugin to Vagrant with command:
 
-    pip install -r requirements.txt
-    make.py configure --qmake-x86="E:\Qt\Qt5.4.1\5.4\msvc2013\bin\qmake.exe"
-    make.py configure --qmake-x64="E:\Qt\Qt5.4.1_64\5.4\msvc2013_64\bin\qmake.exe"
-    make.py configure --msvc-vars="C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat"
-    make.py configure --wot-install="E:\Games\World_of_Tanks"
+    vagrant plugin install vagrant-reload
 
-Adjust the paths to match your environment.
+Next, clone this git repository to your hard drive.
+
+Finally open 'Vagrantfile' to a text editor and make sure WOTPATH variable points to your World of Tanks installation. If it does not, adjust the variable accordingly.
+
+# Start VM
+Next, you need to create a Virtual Machine (VM) which will house all programs and libraries required for TessuMod's development. To start, execute following command in the cloned repository folder:
+
+    vagrant up
+
+On first run this will take ~1 hour as it automatically:
+ * creates a VM,
+ * downloads and installs Windows 10 to VM,
+ * downloads and installs tools like Python and Visual Studio,
+ * downloads Qt and OpenAL Soft libraries, builds them and installs them
+
+Once those are done running 'vagrant up' next time will just start the pre-existing VM, dropping execution time to less than 1 minute.
+
+# Open Powershell prompt to VM
+When the VM is running ('vagrant up' executed) you can open a Powershell prompt to the new VM. There are multiple ways to do that, but easiest is to execute following file from the repository folder in a Powershell prompt:
+
+    .\vagrant-powershell.ps1
+
+You should be then connected to VM and presented with prompt:
+
+    [localhost]: PS C:\Vagrant>
+
+C:\Vagrant is mounted to your cloned repository folder and any changes you do there will reflect to your repository folder as well.
+
+# Compile, install and run tests
 
 To compile and package everything, execute command:
 
-    make.py build
+    [localhost]: PS C:\Vagrant> make.py build
 
 To compile, package and install the mod to World of Tanks's installation directory, execute command:
 
-    make.py install
+    [localhost]: PS C:\Vagrant> make.py install
 
 You can also follow python.log for changes with command:
 
-    make.py tail
+    [localhost]: PS C:\Vagrant> make.py tail
 
 For running unit tests and functional tests execute command:
 
-    make.py tests
+    [localhost]: PS C:\Vagrant> make.py tests
 
 To start from clean table, without previous build artifacts and packages execute command:
 
-    make.py clean
+    [localhost]: PS C:\Vagrant> make.py clean
 
 If you're lazy and don't care to install Visual Studio and Qt libraries (or just want a fast build) you can skip building of TessuMod's TeamSpeak Plugin with command:
 
-    make.py --exclude-tags=tsplugin install
+    [localhost]: PS C:\Vagrant> make.py --exclude-tags=tsplugin install
 
 All taken together for fast testing of your changes:
 
-    make.py --exclude-tags=tsplugin clean install tail
+    [localhost]: PS C:\Vagrant> make.py --exclude-tags=tsplugin clean install tail
+
+# Shutting down the VM
+Execute following command in your local machine within the repository folder:
+
+    vagrant halt
