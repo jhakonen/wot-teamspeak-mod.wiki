@@ -44,31 +44,31 @@ C:\Vagrant is mounted to your cloned repository folder and any changes you do th
 
 To compile and package everything, execute command:
 
-    [localhost]: PS C:\Vagrant> make.py build
+    [localhost]: PS C:\Vagrant> python make.py build
 
 To compile, package and install the mod to World of Tanks's installation directory, execute command:
 
-    [localhost]: PS C:\Vagrant> make.py install
+    [localhost]: PS C:\Vagrant> python make.py install
 
 You can also follow python.log for changes with command:
 
-    [localhost]: PS C:\Vagrant> make.py tail
+    [localhost]: PS C:\Vagrant> python make.py tail
 
 For running unit tests and functional tests execute command:
 
-    [localhost]: PS C:\Vagrant> make.py tests
+    [localhost]: PS C:\Vagrant> python make.py tests
 
 To start from clean table, without previous build artifacts and packages execute command:
 
-    [localhost]: PS C:\Vagrant> make.py clean
+    [localhost]: PS C:\Vagrant> python make.py clean
 
 If you're lazy and don't care to install Visual Studio and Qt libraries (or just want a fast build) you can skip building of TessuMod's TeamSpeak Plugin with command:
 
-    [localhost]: PS C:\Vagrant> make.py --exclude-tags=tsplugin install
+    [localhost]: PS C:\Vagrant> python make.py --exclude-tags=tsplugin install
 
 All taken together for fast testing of your changes:
 
-    [localhost]: PS C:\Vagrant> make.py --exclude-tags=tsplugin clean install tail
+    [localhost]: PS C:\Vagrant> python make.py --exclude-tags=tsplugin clean install tail
 
 # Shutting down the VM
 Execute following command in your local machine within the repository folder:
