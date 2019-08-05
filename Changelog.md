@@ -1,3 +1,7 @@
+This page is obsolete, for changelog of more recent versions, see releases page:
+
+https://github.com/jhakonen/wot-teamspeak-mod/releases
+
 Version 0.5.2, 12.2.2015:
 - Supports WOT version 0.9.6.
 
