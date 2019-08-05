@@ -21,26 +21,32 @@ http://forum.teamspeak.com/showthread.php/66509-Official-ClientQuery-Plugin
 
 With this plugin TessuMod supports 3D audio, positioning users voice in TeamSpeak so that their voices appear to come from their vehicle's direction on battlefield.
 
-Plugin's installer is included in TessuMod's release archive and you can install it if you wish. Installation is **optional**, TessuMod works fine without it, it just will not support 3D audio without it. 
-
 All positioning is done on your computer, no player positions or other data is sent to external servers or to other TeamSpeak users.
 
 Also, other players do not need to have TessuMod or this plugin installed for their voices to be correctly positioned for you. All that is required is that the players are succesfully matched to their TeamSpeak users at your end.
 
+Installation is **optional**, TessuMod works fine without it, it just will not support 3D audio without it.
+
 For instructions of how to configure this plugin see:
 https://github.com/jhakonen/wot-teamspeak-plugin
 
-## Installation
-The mod advertises the plugin in-game in garage's system notification center (lower right corner) when the mod connects to your TeamSpeak client and the plugin hasn't been installed yet:
+## Downloading
+
+You can download the plugin from here:
+https://www.myteamspeak.com/addons/01a0f828-894c-45b7-a852-937b47ceb1ed
+
+TessuMod will also advertise the plugin in-game in garage's system notification center (lower right corner) when the mod connects to your TeamSpeak client:
 
 [[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_notification.png|height=492px]]
 
-From the notification you can start the installation wizard. If you're using Windows Vista or newer you will likely get prompted for admin privileges which looks something like this (screenshot from Finnish language Windows 7):
+From the notification you can also open the download page (mentioned above) to your web browser.
 
-[[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_uac_prompt.png|height=261px]]
+## Installation
 
-Alternatively you can just execute installer manually. It's installer package **tessumod.ts3_plugin** is found from **res_mods\\\<version\>** -folder. Double clicking the file will start the installation:
+Once downloaded, double clicking the file will start the installation:
 
 [[https://github.com/jhakonen/wot-teamspeak-mod/blob/master/docs/wiki/plugin_install_wizard.png|height=498px]]
+
+Alternatively you can install the plugin from TeamSpeak client: Tools > Options > Addons > Browse Online > Search for "tessumod".
 
 You may need to restart TeamSpeak after the installation has finished.
