@@ -33,7 +33,7 @@ https://github.com/jhakonen/wot-teamspeak-plugin
 ## Downloading
 
 You can download the plugin from here:
-https://www.myteamspeak.com/addons/01a0f828-894c-45b7-a852-937b47ceb1ed
+https://github.com/jhakonen/wot-teamspeak-plugin/releases/
 
 TessuMod will also advertise the plugin in-game in garage's system notification center (lower right corner) when the mod connects to your TeamSpeak client:
 
